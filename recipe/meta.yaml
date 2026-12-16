@@ -1,5 +1,5 @@
 {% set name = "pysjef" %}
-{% set version = "1.45.40" %}
+{% set version = "1.45.41" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/molpro/sjef/archive/refs/tags/{{ version }}.tar.gz
-  sha256: dbf69d5097b2c4848bb2730892c4852235f313b7d564c73de26f9a9e4b0b8ca4
+  sha256: 757cdb423570837a58ab50611c6402946ce2fbfdfcd36a18207eda801ac5fb8b
 
 
 build:
