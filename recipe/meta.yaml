@@ -1,5 +1,5 @@
 {% set name = "pysjef" %}
-{% set version = "1.45.41" %}
+{% set version = "1.45.42" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/molpro/sjef/archive/refs/tags/{{ version }}.tar.gz
-  sha256: 757cdb423570837a58ab50611c6402946ce2fbfdfcd36a18207eda801ac5fb8b
+  sha256: 99a555f2393681e2201ce0307ac05518e52999643c86d2972064f7e6fc586d02
 
 
 build:
@@ -18,7 +18,7 @@ build:
     - git clone --depth 1 https://github.com/molpro/cwrsync %TEMP%\cwrsync  # [win]
     - robocopy %TEMP%\cwrsync %LIBRARY_PREFIX%\rsync /E /XD .git  # [win]
     - if %ERRORLEVEL% GEQ 8 exit /b 1  # [win]
-  number: 1
+  number: 0
 
 requirements:
   build:
